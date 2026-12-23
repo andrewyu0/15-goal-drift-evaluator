@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 164 54" fill="none">
+	<defs>
+		<g id="cloud" shape-rendering="crispEdges">
+			<path fill="#e0e6ff" d="M0 8h2V6h3V4h3V2h2V0h6v2h2v3h4v2h2v2h3v2H0z"/>
+			<path fill="#f0f3ff" d="M2 8h3V6h3V4h2V2h6v2h2v2h3v2h-8V7H9v2H2z"/>
+			<path fill="#c9d4ff" d="M0 10h27v1H0zm3 3h8v1H3z"/>
+		</g>
+		<path id="star" d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" shape-rendering="crispEdges"/>
+		<g id="grass" shape-rendering="crispEdges">
+			<path fill="#5656f8" d="M0 1h1v1h1V0h1v3h1V2h1v2H1V3H0z"/>
+		</g>
+		<g id="island" shape-rendering="crispEdges">
+			<path fill="#2c318d" d="M0 0h35v5h-2v2h-3v2h-4v3h-4v-2h-3v3h-2v2h-4v-3H8V9H5V6H2V4H0z"/>
+			<path fill="#6661f6" d="M1 1h33v3h-2v2h-3v2h-4v3h-2V9h-5v3h-2v2h-2v-3H9V8H6V5H3V3H1z"/>
+			<path fill="#949dff" d="M3 3h26v2h-5v2h-4V6h-4v4h-3V8H8V5H3z"/>
+			<path fill="#4445cf" d="M3 4h3v2H3zm6 2h2v2H9zm2 3h3v2h-3zm7-2h2v2h-2zm6-2h3v2h-3zm5-1h3v2h-3zm-7 4h2v2h-2z"/>
+			<path fill="#4344dd" d="M0 0h35v4h-4V3h-3v2h-3V3h-6v1h-5v1h-2V3H9v1H5V3H0z"/>
+			<path fill="#767aff" d="M0 0h35v2h-8v1h-2V2h-8v1h-4V2H8v1H6V2H0z"/>
+			<path fill="#a6b6ff" d="M0 0h35v1H0z"/>
+		</g>
+	</defs>
+	<use xlink:href="#cloud" x="6" y="14"/>
+	<use xlink:href="#cloud" transform="translate(88 3) scale(.7)"/>
+	<use xlink:href="#cloud" transform="translate(139 17) scale(.8)"/>
+	<use xlink:href="#cloud" transform="translate(87 36) scale(.52)"/>
+	<g fill="#7781fc">
+		<use xlink:href="#star" x="30" y="7"/>
+		<use xlink:href="#star" x="78" y="27"/>
+		<use xlink:href="#star" x="144" y="5"/>
+		<use xlink:href="#star" transform="translate(110 16) scale(.7)"/>
+		<use xlink:href="#star" transform="translate(9 36) scale(.64)"/>
+	</g>
+	<g shape-rendering="crispEdges">
+		<path fill="#abb9ff" d="M20 32h2v2h-2zm51 11h2v2h-2zM74 6h2v2h-2zM151 35h2v2h-2zM103 46h2v2h-2zM19 5h1v1h-1zm20 8h1v1h-1zM86 18h1v1h-1z"/>
+		<use xlink:href="#island" transform="translate(30 38) scale(1.1 1)"/>
+		<use xlink:href="#island" x="112" y="36"/>
+		<use xlink:href="#grass" x="33" y="34"/>
+		<use xlink:href="#grass" x="61" y="34"/>
+		<use xlink:href="#grass" x="138" y="32"/>
+		<use xlink:href="#grass" x="115" y="32"/>
+		<path fill="#171b61" d="M42 38h17v1H42zM122 35h8v1h-8z"/>
+		<!-- Checkered finish flag -->
+		<path fill="#21245f" d="M125 9h2v26h-2zm-1-2h4v3h-4z"/>
+		<path fill="#5356fe" d="M125 7h2v2h-2z"/>
+		<path fill="#3331ad" d="M127 10h9v1h8v10h-8v-1h-9z"/>
+		<path fill="#5659ff" d="M127 10h9v1h7v9h-7v-1h-9z"/>
+		<path fill="#fff" d="M130 10h3v3h-3zm6 1h4v3h-4zm-9 2h3v3h-3zm6 0h3v3h-3zm7 1h3v3h-3zm-10 2h3v3h-3zm6 1h4v3h-4z"/>
+	</g>
+	<path d="M70 20Q97 5 120 29" stroke="#767afa" stroke-width=".85" stroke-dasharray="2.2 2.2"/>
+	<path d="m116.5 29 4 .7-.7-4" stroke="#767afa" stroke-width="1"/>
+	<!-- Airborne robot -->
+	<g transform="translate(39 1)" shape-rendering="crispEdges">
+		<path fill="#8793ff" d="M-6 16h6v1h-6zm-4 4h9v1h-9zm5 4h3v1h-3z"/>
+		<path fill="#171c56" d="M10 0h4v1h1v4h-2v3h-2V5H9V1h1z"/>
+		<path fill="#5559fa" d="M10 1h4v3h-4z"/>
+		<path fill="#b7eaff" d="M10 1h2v1h-2z"/>
+		<!-- Boots, arms and torso -->
+		<path fill="#151952" d="M5 21h18v2h3v-2h4v1h1v5h-2v2h-5v-1h-2v2h2v5h-6v-1h-2v-2h-5v2H7v-1H5v-4h2v-2H4v2H0v-1h-2v-4h2v-1h3v-2z"/>
+		<path fill="#5355ec" d="M0 24h3v3h-4v-2h1zm26 0h1v-2h2v1h1v3h-2v2h-3v-3h1zM6 30h3v-1h1v3H7v-1H6zm12 1h4v1h1v2h-4v-1h-1z"/>
+		<path fill="#929dff" d="M4 23h4v3H4zm18 0h3v3h-3zM9 29h4v2H9zm7 1h3v2h-3z"/>
+		<path fill="#dbe3ff" d="M9 22h12v7h-2v2h-8v-2H9z"/>
+		<path fill="#fff" d="M12 23h9v5h-2v1h-7z"/>
+		<path fill="#4854f4" d="M15 25h4v2h-4z"/>
+		<!-- Helmet and visor -->
+		<path fill="#171c56" d="M6 6h17v1h2v2h2v4h1v6h-2v2h-2v1h-2v1H6v-1H4v-2H2v-2H0v-6h2V9h2V7h2z"/>
+		<path fill="#8e9aff" d="M6 7h17v1h1v2h2v9h-2v2h-2v1H6v-2H4V10h1V8h1z"/>
+		<path fill="#fefeff" d="M7 7h15v1h2v2h1v2H10v2H7v5h2v1h15v1H8v-1H6v-2H5v-7h1V9h1z"/>
+		<path fill="#bfcaff" d="M8 10h2V9h14v1h1v1H10v1H8z"/>
+		<path fill="#181b53" d="M11 10h13v1h2v1h1v6h-2v2H10v-1H8v-7h1v-1h2zM2 11h3v1h1v6H5v1H2z"/>
+		<path fill="#4149d9" d="M2 12h3v6H2z"/>
+		<path fill="#8d97ff" d="M1 13h2v4H1z"/>
+		<path fill="#303884" d="M11 11h12v1H12v1h-2v-1h1z"/>
+		<path fill="#54eafa" d="M14 13h2v4h-2zm8 0h2v4h-2z"/>
+		<path fill="#fff" d="M14 13h2v1h-2zm8 0h2v1h-2z"/>
+	</g>
+</svg>
